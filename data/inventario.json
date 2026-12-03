@@ -1,0 +1,122 @@
+[
+  {
+    "id_producto": "LOG-001",
+    "producto": "Mouse Logitech MX Master 3S Grafito",
+    "cantidad_existente": 14,
+    "proveedor": "Logitech Colombia",
+    "valor_compra": 350000,
+    "valor_venta": 499900
+  },
+  {
+    "id_producto": "LOG-002",
+    "producto": "Mouse Gamer Logitech G502 HERO 25K",
+    "cantidad_existente": 18,
+    "proveedor": "Logitech G Colombia",
+    "valor_compra": 175000,
+    "valor_venta": 249900
+  },
+  {
+    "id_producto": "LOG-003",
+    "producto": "Mouse Gamer Logitech G502 X LIGHTSPEED",
+    "cantidad_existente": 3,
+    "proveedor": "Logitech G Colombia",
+    "valor_compra": 445000,
+    "valor_venta": 599900
+  },
+  {
+    "id_producto": "LOG-004",
+    "producto": "Mouse Gamer Logitech G305 LIGHTSPEED",
+    "cantidad_existente": 22,
+    "proveedor": "Logitech G Colombia",
+    "valor_compra": 135000,
+    "valor_venta": 199900
+  },
+  {
+    "id_producto": "LOG-005",
+    "producto": "Mouse Logitech Pebble 2 M350s Bluetooth",
+    "cantidad_existente": 30,
+    "proveedor": "Logitech Colombia",
+    "valor_compra": 62000,
+    "valor_venta": 99900
+  },
+  {
+    "id_producto": "LOG-006",
+    "producto": "Mouse Ergonómico Vertical Logitech Lift",
+    "cantidad_existente": 11,
+    "proveedor": "Logitech Colombia",
+    "valor_compra": 240000,
+    "valor_venta": 349900
+  },
+  {
+    "id_producto": "LOG-007",
+    "producto": "Teclado Logitech MX Keys Mini Inalámbrico",
+    "cantidad_existente": 4,
+    "proveedor": "Logitech Colombia",
+    "valor_compra": 415000,
+    "valor_venta": 569900
+  },
+  {
+    "id_producto": "LOG-008",
+    "producto": "Teclado Logitech Pebble Keys 2 K380s",
+    "cantidad_existente": 20,
+    "proveedor": "Logitech Colombia",
+    "valor_compra": 118000,
+    "valor_venta": 179900
+  },
+  {
+    "id_producto": "LOG-009",
+    "producto": "Combo Logitech Pebble 2 (K380s + M350s)",
+    "cantidad_existente": 16,
+    "proveedor": "Logitech Colombia",
+    "valor_compra": 195000,
+    "valor_venta": 289900
+  },
+  {
+    "id_producto": "LOG-010",
+    "producto": "Combo Inalámbrico Logitech MK270",
+    "cantidad_existente": 28,
+    "proveedor": "Logitech Colombia",
+    "valor_compra": 82000,
+    "valor_venta": 127900
+  },
+  {
+    "id_producto": "LOG-011",
+    "producto": "Combo Gamer Logitech G203 RGB + Pad G240",
+    "cantidad_existente": 25,
+    "proveedor": "Logitech G Colombia",
+    "valor_compra": 98000,
+    "valor_venta": 149900
+  },
+  {
+    "id_producto": "LOG-012",
+    "producto": "Audífonos Gamer Logitech G435 LIGHTSPEED",
+    "cantidad_existente": 15,
+    "proveedor": "Logitech G Colombia",
+    "valor_compra": 255000,
+    "valor_venta": 349900
+  },
+  {
+    "id_producto": "LOG-013",
+    "producto": "Diadema Gamer Logitech G733 RGB 7.1",
+    "cantidad_existente": 2,
+    "proveedor": "Logitech G Colombia",
+    "valor_compra": 560000,
+    "valor_venta": 749900
+  },
+  {
+    "id_producto": "LOG-014",
+    "producto": "Diadema Inalámbrica Logitech Zone Vibe 100",
+    "cantidad_existente": 12,
+    "proveedor": "Logitech Colombia",
+    "valor_compra": 380000,
+    "valor_venta": 519900
+  },
+  {
+    "id_producto": "LOG-015",
+    "producto": "Webcam Logitech Brio 300 Full HD 1080p",
+    "cantidad_existente": 19,
+    "proveedor": "Logitech Colombia",
+    "valor_compra": 215000,
+    "valor_venta": 329900
+  }
+]

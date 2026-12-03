@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tecny++ | Dashboard Administrativo</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="topbar-row">
+        <a href="index.html" class="brand" aria-label="Volver a la tienda Tecny++">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Tecny++ Admin</span>
+        </a>
+        <nav class="nav-actions" aria-label="Navegación administrativa">
+          <a href="index.html" class="nav-btn">Ver Tienda</a>
+          <a href="admin.html" class="nav-btn nav-btn--primary">Dashboard</a>
+        </nav>
+      </div>
+
+      <label class="search-pill" aria-label="Filtrar productos en el dashboard">
+        <span class="search-pill__icon" aria-hidden="true">&#128269;</span>
+        <input
+          type="search"
+          id="buscador-admin"
+          class="search-pill__input"
+          placeholder="Filtrar producto por nombre o ID (ej. LOG-001)..."
+          autocomplete="off"
+        />
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <span class="page-eyebrow">Analítica Comercial · Noviembre 2026</span>
+      <h1 class="page-title">Dashboard de Ventas e Inventario</h1>
+      <p class="page-subtitle">
+        Indicadores clave, anillos de desempeño, ranking interactivo Top 5, alertas de stock bajo y proyección semanal calculados en vivo con JS Vanilla.
+      </p>
+    </section>
+
+    <div id="estado-admin" class="status-banner" role="status" aria-live="polite">
+      Cargando y cruzando <code>data/ventas.json</code> y <code>data/inventario.json</code>...
+    </div>
+
+    <!-- 5 Tarjetas KPI -->
+    <section id="kpi-grid" class="kpi-grid" aria-label="Indicadores clave de desempeño"></section>
+
+    <!-- Paneles del Dashboard -->
+    <section class="dashboard-grid" aria-label="Visualizaciones y alertas">
+      <!-- Anillos de salud comercial (puro CSS conic-gradient) -->
+      <article class="card card--full">
+        <header class="card-header">
+          <h2 class="card-title">Indicadores de Salud Comercial</h2>
+          <p class="card-subtitle">Proporciones calculadas en tiempo real a partir de ventas e inventario</p>
+        </header>
+        <div id="gauges-grid" class="gauges-grid"></div>
+      </article>
+
+      <!-- Top 5 Ranking interactivo con barras horizontales DOM -->
+      <article class="card">
+        <header class="card-header card-header--row">
+          <div>
+            <h2 class="card-title">Top 5 Productos</h2>
+            <p class="card-subtitle">Ranking con reduce() y sort() + barras DOM</p>
+          </div>
+          <div id="top5-tabs" class="seg-tabs" role="tablist" aria-label="Criterio de ranking Top 5">
+            <button type="button" class="seg-tab seg-tab--active" data-metric="ingresos">Ingresos</button>
+            <button type="button" class="seg-tab" data-metric="utilidad_bruta">Utilidad</button>
+            <button type="button" class="seg-tab" data-metric="unidades_vendidas">Unidades</button>
+          </div>
+        </header>
+        <div id="top5-ranking" class="bar-list"></div>
+      </article>
+
+      <!-- Gráfico de barras verticales DOM (Rentabilidad / Utilidad Bruta Top 8) -->
+      <article class="card">
+        <header class="card-header">
+          <h2 class="card-title">Utilidad Bruta por Producto (Top 8)</h2>
+          <p class="card-subtitle">Barras verticales generadas directamente en el DOM (en miles COP)</p>
+        </header>
+        <div id="grafico-barras" class="vchart" aria-label="Gráfico de barras de utilidad bruta"></div>
+      </article>
+
+      <!-- Alertas de inventario bajo -->
+      <article class="card">
+        <header class="card-header">
+          <h2 class="card-title">Alertas de Inventario Bajo</h2>
+          <p class="card-subtitle">Artículos con stock actual igual o inferior a 5 unidades</p>
+        </header>
+        <div id="alertas-stock" class="alert-list"></div>
+      </article>
+
+      <!-- Proyección semanal simple -->
+      <article class="card">
+        <header class="card-header">
+          <h2 class="card-title">Proyección Semanal Simple</h2>
+          <p class="card-subtitle">Demanda estimada para los próximos 7 días (mensual / 30 × 7)</p>
+        </header>
+        <div id="proyeccion-resumen" class="forecast-summary"></div>
+        <div id="proyeccion-barras" class="bar-list"></div>
+        <p class="disclaimer-note">
+          <strong>Nota metodológica:</strong> Esta proyección es una estimación lineal sencilla a partir del promedio diario del mes y no un modelo predictivo avanzado.
+        </p>
+      </article>
+
+      <!-- Tabla completa de rentabilidad y stock -->
+      <article class="card card--full">
+        <header class="card-header card-header--row">
+          <div>
+            <h2 class="card-title">Detalle Completo de Inventario y Rentabilidad</h2>
+            <p class="card-subtitle">Cruce de los 15 productos (filtrable desde la barra superior)</p>
+          </div>
+          <div class="email-links" aria-label="Campañas de email marketing">
+            <a href="emails/email-01.html" target="_blank" class="nav-btn">Email 01: Estrella</a>
+            <a href="emails/email-02.html" target="_blank" class="nav-btn">Email 02: Populares</a>
+            <a href="emails/email-03.html" target="_blank" class="nav-btn">Email 03: Oportunidad</a>
+          </div>
+        </header>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Stock</th>
+                <th>Unid. Mes</th>
+                <th>Ingresos</th>
+                <th>Utilidad</th>
+                <th>Margen</th>
+                <th>Demanda / Sem</th>
+              </tr>
+            </thead>
+            <tbody id="tabla-detalle"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Tecny++ · Panel Administrativo sin librerías externas.</p>
+  </footer>
+
+  <script src="js/admin.js" defer></script>
+</body>
+</html>

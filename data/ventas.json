@@ -1,0 +1,802 @@
+[
+    {
+        "fecha":  "2026-11-01",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-01",
+        "id_producto":  "LOG-010",
+        "producto":  "Combo Inalámbrico Logitech MK270",
+        "cantidad":  1,
+        "valor_unitario":  127900,
+        "total":  127900
+    },
+    {
+        "fecha":  "2026-11-01",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-01",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  2,
+        "valor_unitario":  99900,
+        "total":  199800
+    },
+    {
+        "fecha":  "2026-11-02",
+        "id_producto":  "LOG-002",
+        "producto":  "Mouse Gamer Logitech G502 HERO 25K",
+        "cantidad":  1,
+        "valor_unitario":  249900,
+        "total":  249900
+    },
+    {
+        "fecha":  "2026-11-02",
+        "id_producto":  "LOG-006",
+        "producto":  "Mouse Ergonómico Vertical Logitech Lift",
+        "cantidad":  1,
+        "valor_unitario":  349900,
+        "total":  349900
+    },
+    {
+        "fecha":  "2026-11-02",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-03",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  4,
+        "valor_unitario":  149900,
+        "total":  599600
+    },
+    {
+        "fecha":  "2026-11-03",
+        "id_producto":  "LOG-010",
+        "producto":  "Combo Inalámbrico Logitech MK270",
+        "cantidad":  3,
+        "valor_unitario":  127900,
+        "total":  383700
+    },
+    {
+        "fecha":  "2026-11-03",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-03",
+        "id_producto":  "LOG-010",
+        "producto":  "Combo Inalámbrico Logitech MK270",
+        "cantidad":  3,
+        "valor_unitario":  127900,
+        "total":  383700
+    },
+    {
+        "fecha":  "2026-11-04",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-04",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-04",
+        "id_producto":  "LOG-012",
+        "producto":  "Audífonos Gamer Logitech G435 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  349900,
+        "total":  349900
+    },
+    {
+        "fecha":  "2026-11-05",
+        "id_producto":  "LOG-003",
+        "producto":  "Mouse Gamer Logitech G502 X LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  599900,
+        "total":  599900
+    },
+    {
+        "fecha":  "2026-11-05",
+        "id_producto":  "LOG-006",
+        "producto":  "Mouse Ergonómico Vertical Logitech Lift",
+        "cantidad":  2,
+        "valor_unitario":  349900,
+        "total":  699800
+    },
+    {
+        "fecha":  "2026-11-05",
+        "id_producto":  "LOG-009",
+        "producto":  "Combo Logitech Pebble 2 (K380s + M350s)",
+        "cantidad":  1,
+        "valor_unitario":  289900,
+        "total":  289900
+    },
+    {
+        "fecha":  "2026-11-05",
+        "id_producto":  "LOG-008",
+        "producto":  "Teclado Logitech Pebble Keys 2 K380s",
+        "cantidad":  1,
+        "valor_unitario":  179900,
+        "total":  179900
+    },
+    {
+        "fecha":  "2026-11-05",
+        "id_producto":  "LOG-007",
+        "producto":  "Teclado Logitech MX Keys Mini Inalámbrico",
+        "cantidad":  1,
+        "valor_unitario":  569900,
+        "total":  569900
+    },
+    {
+        "fecha":  "2026-11-06",
+        "id_producto":  "LOG-014",
+        "producto":  "Diadema Inalámbrica Logitech Zone Vibe 100",
+        "cantidad":  1,
+        "valor_unitario":  519900,
+        "total":  519900
+    },
+    {
+        "fecha":  "2026-11-06",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-07",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  2,
+        "valor_unitario":  199900,
+        "total":  399800
+    },
+    {
+        "fecha":  "2026-11-07",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  2,
+        "valor_unitario":  99900,
+        "total":  199800
+    },
+    {
+        "fecha":  "2026-11-08",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-08",
+        "id_producto":  "LOG-009",
+        "producto":  "Combo Logitech Pebble 2 (K380s + M350s)",
+        "cantidad":  1,
+        "valor_unitario":  289900,
+        "total":  289900
+    },
+    {
+        "fecha":  "2026-11-08",
+        "id_producto":  "LOG-007",
+        "producto":  "Teclado Logitech MX Keys Mini Inalámbrico",
+        "cantidad":  1,
+        "valor_unitario":  569900,
+        "total":  569900
+    },
+    {
+        "fecha":  "2026-11-08",
+        "id_producto":  "LOG-002",
+        "producto":  "Mouse Gamer Logitech G502 HERO 25K",
+        "cantidad":  1,
+        "valor_unitario":  249900,
+        "total":  249900
+    },
+    {
+        "fecha":  "2026-11-09",
+        "id_producto":  "LOG-015",
+        "producto":  "Webcam Logitech Brio 300 Full HD 1080p",
+        "cantidad":  1,
+        "valor_unitario":  329900,
+        "total":  329900
+    },
+    {
+        "fecha":  "2026-11-09",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  3,
+        "valor_unitario":  149900,
+        "total":  449700
+    },
+    {
+        "fecha":  "2026-11-09",
+        "id_producto":  "LOG-009",
+        "producto":  "Combo Logitech Pebble 2 (K380s + M350s)",
+        "cantidad":  1,
+        "valor_unitario":  289900,
+        "total":  289900
+    },
+    {
+        "fecha":  "2026-11-10",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  1,
+        "valor_unitario":  149900,
+        "total":  149900
+    },
+    {
+        "fecha":  "2026-11-10",
+        "id_producto":  "LOG-010",
+        "producto":  "Combo Inalámbrico Logitech MK270",
+        "cantidad":  2,
+        "valor_unitario":  127900,
+        "total":  255800
+    },
+    {
+        "fecha":  "2026-11-10",
+        "id_producto":  "LOG-012",
+        "producto":  "Audífonos Gamer Logitech G435 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  349900,
+        "total":  349900
+    },
+    {
+        "fecha":  "2026-11-10",
+        "id_producto":  "LOG-012",
+        "producto":  "Audífonos Gamer Logitech G435 LIGHTSPEED",
+        "cantidad":  2,
+        "valor_unitario":  349900,
+        "total":  699800
+    },
+    {
+        "fecha":  "2026-11-11",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  2,
+        "valor_unitario":  199900,
+        "total":  399800
+    },
+    {
+        "fecha":  "2026-11-11",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  2,
+        "valor_unitario":  99900,
+        "total":  199800
+    },
+    {
+        "fecha":  "2026-11-11",
+        "id_producto":  "LOG-012",
+        "producto":  "Audífonos Gamer Logitech G435 LIGHTSPEED",
+        "cantidad":  2,
+        "valor_unitario":  349900,
+        "total":  699800
+    },
+    {
+        "fecha":  "2026-11-11",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-12",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-12",
+        "id_producto":  "LOG-008",
+        "producto":  "Teclado Logitech Pebble Keys 2 K380s",
+        "cantidad":  1,
+        "valor_unitario":  179900,
+        "total":  179900
+    },
+    {
+        "fecha":  "2026-11-12",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-13",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  3,
+        "valor_unitario":  99900,
+        "total":  299700
+    },
+    {
+        "fecha":  "2026-11-13",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  1,
+        "valor_unitario":  149900,
+        "total":  149900
+    },
+    {
+        "fecha":  "2026-11-14",
+        "id_producto":  "LOG-003",
+        "producto":  "Mouse Gamer Logitech G502 X LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  599900,
+        "total":  599900
+    },
+    {
+        "fecha":  "2026-11-14",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-14",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  1,
+        "valor_unitario":  149900,
+        "total":  149900
+    },
+    {
+        "fecha":  "2026-11-15",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  3,
+        "valor_unitario":  149900,
+        "total":  449700
+    },
+    {
+        "fecha":  "2026-11-15",
+        "id_producto":  "LOG-002",
+        "producto":  "Mouse Gamer Logitech G502 HERO 25K",
+        "cantidad":  1,
+        "valor_unitario":  249900,
+        "total":  249900
+    },
+    {
+        "fecha":  "2026-11-16",
+        "id_producto":  "LOG-002",
+        "producto":  "Mouse Gamer Logitech G502 HERO 25K",
+        "cantidad":  2,
+        "valor_unitario":  249900,
+        "total":  499800
+    },
+    {
+        "fecha":  "2026-11-16",
+        "id_producto":  "LOG-009",
+        "producto":  "Combo Logitech Pebble 2 (K380s + M350s)",
+        "cantidad":  1,
+        "valor_unitario":  289900,
+        "total":  289900
+    },
+    {
+        "fecha":  "2026-11-16",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-16",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-16",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-17",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-17",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-17",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  2,
+        "valor_unitario":  149900,
+        "total":  299800
+    },
+    {
+        "fecha":  "2026-11-18",
+        "id_producto":  "LOG-006",
+        "producto":  "Mouse Ergonómico Vertical Logitech Lift",
+        "cantidad":  1,
+        "valor_unitario":  349900,
+        "total":  349900
+    },
+    {
+        "fecha":  "2026-11-18",
+        "id_producto":  "LOG-015",
+        "producto":  "Webcam Logitech Brio 300 Full HD 1080p",
+        "cantidad":  2,
+        "valor_unitario":  329900,
+        "total":  659800
+    },
+    {
+        "fecha":  "2026-11-18",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-18",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  4,
+        "valor_unitario":  199900,
+        "total":  799600
+    },
+    {
+        "fecha":  "2026-11-19",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-19",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-20",
+        "id_producto":  "LOG-008",
+        "producto":  "Teclado Logitech Pebble Keys 2 K380s",
+        "cantidad":  1,
+        "valor_unitario":  179900,
+        "total":  179900
+    },
+    {
+        "fecha":  "2026-11-20",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-20",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  1,
+        "valor_unitario":  149900,
+        "total":  149900
+    },
+    {
+        "fecha":  "2026-11-20",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-20",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  1,
+        "valor_unitario":  149900,
+        "total":  149900
+    },
+    {
+        "fecha":  "2026-11-21",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-21",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  3,
+        "valor_unitario":  149900,
+        "total":  449700
+    },
+    {
+        "fecha":  "2026-11-21",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-21",
+        "id_producto":  "LOG-014",
+        "producto":  "Diadema Inalámbrica Logitech Zone Vibe 100",
+        "cantidad":  1,
+        "valor_unitario":  519900,
+        "total":  519900
+    },
+    {
+        "fecha":  "2026-11-22",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-22",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  4,
+        "valor_unitario":  199900,
+        "total":  799600
+    },
+    {
+        "fecha":  "2026-11-22",
+        "id_producto":  "LOG-002",
+        "producto":  "Mouse Gamer Logitech G502 HERO 25K",
+        "cantidad":  1,
+        "valor_unitario":  249900,
+        "total":  249900
+    },
+    {
+        "fecha":  "2026-11-22",
+        "id_producto":  "LOG-015",
+        "producto":  "Webcam Logitech Brio 300 Full HD 1080p",
+        "cantidad":  2,
+        "valor_unitario":  329900,
+        "total":  659800
+    },
+    {
+        "fecha":  "2026-11-23",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-23",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-23",
+        "id_producto":  "LOG-014",
+        "producto":  "Diadema Inalámbrica Logitech Zone Vibe 100",
+        "cantidad":  1,
+        "valor_unitario":  519900,
+        "total":  519900
+    },
+    {
+        "fecha":  "2026-11-24",
+        "id_producto":  "LOG-002",
+        "producto":  "Mouse Gamer Logitech G502 HERO 25K",
+        "cantidad":  1,
+        "valor_unitario":  249900,
+        "total":  249900
+    },
+    {
+        "fecha":  "2026-11-24",
+        "id_producto":  "LOG-008",
+        "producto":  "Teclado Logitech Pebble Keys 2 K380s",
+        "cantidad":  1,
+        "valor_unitario":  179900,
+        "total":  179900
+    },
+    {
+        "fecha":  "2026-11-25",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-25",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  2,
+        "valor_unitario":  149900,
+        "total":  299800
+    },
+    {
+        "fecha":  "2026-11-26",
+        "id_producto":  "LOG-001",
+        "producto":  "Mouse Logitech MX Master 3S Grafito",
+        "cantidad":  1,
+        "valor_unitario":  499900,
+        "total":  499900
+    },
+    {
+        "fecha":  "2026-11-26",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-26",
+        "id_producto":  "LOG-010",
+        "producto":  "Combo Inalámbrico Logitech MK270",
+        "cantidad":  1,
+        "valor_unitario":  127900,
+        "total":  127900
+    },
+    {
+        "fecha":  "2026-11-26",
+        "id_producto":  "LOG-013",
+        "producto":  "Diadema Gamer Logitech G733 RGB 7.1",
+        "cantidad":  1,
+        "valor_unitario":  749900,
+        "total":  749900
+    },
+    {
+        "fecha":  "2026-11-26",
+        "id_producto":  "LOG-012",
+        "producto":  "Audífonos Gamer Logitech G435 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  349900,
+        "total":  349900
+    },
+    {
+        "fecha":  "2026-11-26",
+        "id_producto":  "LOG-008",
+        "producto":  "Teclado Logitech Pebble Keys 2 K380s",
+        "cantidad":  2,
+        "valor_unitario":  179900,
+        "total":  359800
+    },
+    {
+        "fecha":  "2026-11-26",
+        "id_producto":  "LOG-010",
+        "producto":  "Combo Inalámbrico Logitech MK270",
+        "cantidad":  1,
+        "valor_unitario":  127900,
+        "total":  127900
+    },
+    {
+        "fecha":  "2026-11-26",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-27",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-27",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  3,
+        "valor_unitario":  149900,
+        "total":  449700
+    },
+    {
+        "fecha":  "2026-11-28",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-28",
+        "id_producto":  "LOG-004",
+        "producto":  "Mouse Gamer Logitech G305 LIGHTSPEED",
+        "cantidad":  1,
+        "valor_unitario":  199900,
+        "total":  199900
+    },
+    {
+        "fecha":  "2026-11-29",
+        "id_producto":  "LOG-015",
+        "producto":  "Webcam Logitech Brio 300 Full HD 1080p",
+        "cantidad":  2,
+        "valor_unitario":  329900,
+        "total":  659800
+    },
+    {
+        "fecha":  "2026-11-29",
+        "id_producto":  "LOG-005",
+        "producto":  "Mouse Logitech Pebble 2 M350s Bluetooth",
+        "cantidad":  1,
+        "valor_unitario":  99900,
+        "total":  99900
+    },
+    {
+        "fecha":  "2026-11-29",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  2,
+        "valor_unitario":  149900,
+        "total":  299800
+    },
+    {
+        "fecha":  "2026-11-30",
+        "id_producto":  "LOG-011",
+        "producto":  "Combo Gamer Logitech G203 RGB + Pad G240",
+        "cantidad":  1,
+        "valor_unitario":  149900,
+        "total":  149900
+    },
+    {
+        "fecha":  "2026-11-30",
+        "id_producto":  "LOG-008",
+        "producto":  "Teclado Logitech Pebble Keys 2 K380s",
+        "cantidad":  1,
+        "valor_unitario":  179900,
+        "total":  179900
+    },
+    {
+        "fecha":  "2026-11-30",
+        "id_producto":  "LOG-015",
+        "producto":  "Webcam Logitech Brio 300 Full HD 1080p",
+        "cantidad":  1,
+        "valor_unitario":  329900,
+        "total":  329900
+    }
+]

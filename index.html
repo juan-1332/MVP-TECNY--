@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tecny++ | Tienda Virtual</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="topbar-row">
+        <a href="index.html" class="brand" aria-label="Inicio Tecny++">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Tecny++</span>
+        </a>
+        <nav class="nav-actions" aria-label="Navegación principal">
+          <button
+            type="button"
+            id="abrir-carrito"
+            class="nav-btn cart-trigger"
+            aria-label="Abrir carrito de compras"
+          >
+            <span>Carrito</span>
+            <span id="cart-count" class="cart-count">0</span>
+          </button>
+          <a href="admin.html" class="nav-btn nav-btn--primary">Dashboard Admin</a>
+        </nav>
+      </div>
+
+      <label class="search-pill" aria-label="Buscar productos">
+        <span class="search-pill__icon" aria-hidden="true">&#128269;</span>
+        <input
+          type="search"
+          id="buscador"
+          class="search-pill__input"
+          placeholder="Buscar periféricos, mouse, teclados..."
+          autocomplete="off"
+        />
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <span class="page-eyebrow">Catálogo Oficial · Tecnología &amp; Gaming</span>
+      <h1 class="page-title">Tienda Virtual Tecny++</h1>
+      <p class="page-subtitle">
+        Periféricos y accesorios Logitech con inventario en tiempo real. Explora por categoría, compara precios y arma tu pedido.
+      </p>
+    </section>
+
+    <section id="categorias-tabs" class="category-tabs" aria-label="Categorías de productos"></section>
+
+    <section class="store-controls" aria-label="Filtros del catálogo">
+      <div class="filter-group">
+        <select id="filtro-proveedor" class="filter-select" aria-label="Filtrar por proveedor">
+          <option value="todos">Todos los proveedores</option>
+        </select>
+        <select id="orden-productos" class="filter-select" aria-label="Ordenar productos">
+          <option value="default">Orden original</option>
+          <option value="precio-asc">Precio: menor a mayor</option>
+          <option value="precio-desc">Precio: mayor a menor</option>
+          <option value="stock-asc">Menor stock primero</option>
+        </select>
+      </div>
+      <p id="catalogo-meta" class="catalog-meta">Cargando catálogo...</p>
+    </section>
+
+    <div id="estado-tienda" class="status-banner" role="status" aria-live="polite">
+      Cargando productos desde <code>data/inventario.json</code>...
+    </div>
+
+    <section id="catalogo" class="product-grid" aria-label="Catálogo de productos"></section>
+  </main>
+
+  <!-- Drawer interactivo del Carrito de Compras -->
+  <div id="cart-backdrop" class="cart-backdrop" hidden></div>
+  <aside
+    id="cart-drawer"
+    class="cart-drawer"
+    aria-label="Carrito de compras"
+    aria-modal="true"
+    role="dialog"
+    hidden
+  >
+    <header class="cart-drawer__header">
+      <h2 class="cart-drawer__title">Tu Carrito Tecny++</h2>
+      <button type="button" id="cerrar-carrito" class="cart-close" aria-label="Cerrar carrito">&times;</button>
+    </header>
+
+    <div id="cart-items" class="cart-drawer__body"></div>
+
+    <footer class="cart-drawer__footer">
+      <div class="cart-total-row">
+        <span>Total estimado</span>
+        <strong id="cart-total">$0</strong>
+      </div>
+      <div class="cart-actions">
+        <button type="button" id="vaciar-carrito" class="btn-clear">Vaciar</button>
+        <button type="button" id="finalizar-compra" class="btn-checkout">Finalizar Pedido</button>
+      </div>
+    </footer>
+  </aside>
+
+  <!-- Toast de confirmación -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Tecny++ · Tienda Virtual desarrollada con HTML5, CSS3 y JS Vanilla.</p>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
